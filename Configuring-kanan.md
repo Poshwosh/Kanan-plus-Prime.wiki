@@ -8,3 +8,5 @@ Here is a short description of what each of the documents do.
 `disabled.txt` will take precedence over the other two, so if a filename appears in `disabled.txt` it will be disabled regardless if it shows up in `coalesce.txt` or `delayed.txt`. The same filename should not be present in both `coalesce.txt` and `delayed.txt` otherwise it will be ran twice.
 
 Another way of configuring kanan is by appending `.coalesce`, `.delayed`, or `.disabled` to the end of the filename just before the `.js` file extension. This causes the script to be treated as if it were included in one of the above configuration documents. **Note:** this method takes precedence over the configuration files described above.
+
+**If a scripts filename doesn't appear in any of the configuration files, it is ran by kanan normally (it is not coalesced, delayed, or disabled).**
