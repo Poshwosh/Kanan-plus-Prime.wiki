@@ -1,5 +1,7 @@
 <div style="float:right; clear:left;"><a target="_blank" href="http://i.imgur.com/FDiELaZ.jpg"><img src="http://i.imgur.com/FDiELaZ.jpg" width="300"></a></div>
 
+<a href="example.com" target="_blank">New Tab</a>
+
 ##### AlwaysTransCollectMode.js 
 The skill Transformation Mastery comes with a collection journal, and inside of it is a Collect Mode button. By clicking that button, enemies will now display transformation information if they are available to collect or not.
 
