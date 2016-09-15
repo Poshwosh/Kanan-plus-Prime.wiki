@@ -1,12 +1,12 @@
-<div style="float:right; clear:left;"><a target="_blank" href="http://i.imgur.com/FDiELaZ.jpg"><img src="http://i.imgur.com/FDiELaZ.jpg" width="300"></a></div>
+The following contains a list of modifications available in kanan with their respective name and what turning them on does exactly.
 
-<a href="http://example.com" target="_blank">New Tab</a>
+They can all be found in the `./scripts/` directory, and you can disable them by either adding ".disabled" as a suffix to the respective file's name (`FreeZoom.js` > `FreeZoom.disabled.js`) in the `./scripts/` directory, or add the file name (`BitmapFont.js` for example) to `disabled.txt` in the main directory.
 
-<a target="_blank" href="http://i.imgur.com/FDiELaZ.jpg">[[http://i.imgur.com/FDiELaZ.jpg|align=right|width=300px]]</a>
+**AlwaysTransCollectMode.js** created by @Rydian
 
-<a target="_blank" href="http://i.imgur.com/FDiELaZ.jpg">[[http://i.imgur.com/FDiELaZ.jpg|align=right|width=300px]]</a>
-##### AlwaysTransCollectMode.js 
-The skill Transformation Mastery comes with a collection journal in your character menu, and inside of it is a Collect Mode button. By clicking that button, enemies will now display transformation information if they are available to collect or not.
+<img align="right" src="http://i.imgur.com/GjeOSsv.png">
+The skill Transformation Mastery comes with a collection journal in your character menu, and inside of it is a Collect Mode button. By clicking that button, while holding down ALT enemies will now display additional information regarding their transformation collection status.
 
 However, this setting is not saved. It will reset after changing channels or logging out. This modification ensures Collect Mode will always be enabled.
 
+#### BitmapFont.js 
